@@ -43,7 +43,7 @@
     "globals": "^17.14.0",
     "husky": "^9.0.0",
     "lint-staged": "^17.6.0",
-    "maplibre-gl": "^6.16.0",
+    "maplibre-gl": "^6.19.0",
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.3.3",
